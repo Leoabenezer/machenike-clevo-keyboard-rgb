@@ -1,0 +1,13 @@
+{
+  "effect": "rainbow",
+  "speed": 1.0,
+  "brightness": 100,
+  "color": "#00D4FF",
+  "left_color": "#FF2A6D",
+  "mid_color": "#05D9E8",
+  "right_color": "#9D4EDD",
+  "three_zone": false,
+  "half_range": false,
+  "dll_path": "",
+  "keep_running_on_close": true
+}

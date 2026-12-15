@@ -1,0 +1,24 @@
+# User settings & local files (keep personal config out of git)
+keyboard_rgb_config.json
+*.lnk
+*.log
+
+# Proprietary OEM binaries if copied locally
+*.dll
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Editor / OS artifacts
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
